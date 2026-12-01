@@ -1,0 +1,8 @@
+{
+  "invalidPassword": { "username": "Admin", "password": "wrongPass123" },
+  "invalidUsername": { "username": "NoSuchUser99", "password": "admin123" },
+  "emptyUsername": { "username": "", "password": "admin123" },
+  "emptyPassword": { "username": "Admin", "password": "" },
+  "existingSystemUser": "Admin",
+  "nonExistingSystemUser": "zz_no_user_xyz_987"
+}

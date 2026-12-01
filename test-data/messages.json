@@ -1,0 +1,9 @@
+{
+  "required": "Required",
+  "nameTooLong": "Should not exceed 30 characters",
+  "employeeIdTooLong": "Should not exceed 10 characters",
+  "usernameTooShort": "Should be at least 5 characters",
+  "invalidCredentials": "Invalid credentials",
+  "saved": "Successfully Saved",
+  "noRecords": "No Records Found"
+}

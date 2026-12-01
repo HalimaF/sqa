@@ -1,0 +1,12 @@
+{
+  "validEmployee": { "firstName": "Halima", "middleName": "QA", "lastName": "Tester" },
+  "limits": {
+    "nameMaxLength": 30,
+    "employeeIdMaxLength": 10,
+    "usernameMinLength": 5
+  },
+  "menu": {
+    "searchKeyword": "Adm",
+    "noMatchKeyword": "xyz123"
+  }
+}
